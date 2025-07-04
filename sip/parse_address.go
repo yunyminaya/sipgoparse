@@ -305,7 +305,7 @@ func parseRouteAddress(headerText string, address *Uri) (err error) {
 				continue
 			}
 
-			_, e := ParseAddressValue(headerText[:idx], address, nil)
+			_, e := ParseAddressValue(headerText[:idx], address, HeaderParams{})
 			if e != nil {
 				return e
 			}
